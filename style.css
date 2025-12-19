@@ -5,9 +5,9 @@ hr{
     width: 8%;
     height: 4px;
 }
-.card-body{
-    top:80%;
-}
 .card-img-top{
     padding:30%;
+}
+.card-body{
+    top:75%;
 }
