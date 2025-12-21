@@ -11,3 +11,18 @@ hr{
 .card-body{
     top:75%;
 }
+.hovering_shop{
+    background-color: rgba(255, 255,255, 0.5);
+    z-index: 3;
+    top:0;
+    left:0;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 1s;
+    transform: translateY(100%);
+}
+.box:hover .hovering_shop{
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+}
